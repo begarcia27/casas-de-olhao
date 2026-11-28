@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Casa Jerónimo e Casarão AL | Alojamento local em Olhão</title>
+<meta name="description" content="Casa Jerónimo e Casarão AL, alojamento local em Olhão, Algarve. Reserva direta com quem cuida das casas.">
+<meta name="theme-color" content="#173A52">
+<meta property="og:title" content="Casa Jerónimo e Casarão AL | Olhão">
+<meta property="og:description" content="Alojamento local em Olhão, Algarve. Reserva direta com quem cuida das casas.">
+<meta property="og:image" content="fotos/jeronimo-terraco-cobertura.jpg">
+<link rel="preload" as="image" href="fotos/jeronimo-terraco-cobertura.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* v2 (28/11): cal branca de Olhao, azul da Ria e o terracota do terraco dela. Um acento so: terracota.
+   Motion: so transform e clip-path, texto de leitura nasce solido, tudo desliga com reduced-motion. */
+:root{
+  --cal:#F3F4F1;--cal-2:#E7EAE6;--ria:#173A52;--ria-2:#21506F;--terra:#B85A35;--terra-2:#9E4A2A;
+  --tinta:#16222C;--tinta-2:#4A5862;--linha:rgba(22,34,44,.13);--sobre-ria:#EEF2F2;--sobre-ria-2:#B9C8CF;
+  --raio:22px;--ease:cubic-bezier(.16,1,.3,1)
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--cal);color:var(--tinta);font-size:16px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+.wrap{width:min(1200px,100% - 40px);margin:0 auto}
+.serif,h1,h2,.lead,.piso-nome{font-family:"Playfair Display",Georgia,serif;font-weight:400}
+.rotulo{font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra-2)}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 20px;border-radius:999px;font-size:.8rem;font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease),border-color .25s;white-space:nowrap}
+.pill:hover{transform:translateY(-1px)}.pill:active{transform:scale(.98)}
+.pill.cheio{background:var(--terra);color:#fff}.pill.cheio:hover{background:var(--terra-2)}
+.pill.claro{background:#fff;color:var(--tinta)}.pill.claro:hover{background:var(--cal-2)}
+.pill.contorno{border:1px solid currentColor}
+.pill svg{width:15px;height:15px;flex:none;transition:transform .35s var(--ease)}
+.pill:hover svg{transform:translateX(4px)}
+
+/* menu */
+.menu{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:20;width:min(1180px,100% - 24px);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 20px;border-radius:999px;background:rgba(14,30,42,.66);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);border:1px solid rgba(255,255,255,.24);box-shadow:inset 0 1px 0 rgba(255,255,255,.18);color:#fff;transition:background .35s,color .35s,border-color .35s}
+.menu.solido{background:rgba(243,244,241,.92);color:var(--tinta);border-color:var(--linha);box-shadow:0 10px 30px -18px rgba(22,34,44,.35)}
+.menu .marca{font-family:"Playfair Display",Georgia,serif;font-size:1.12rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.menu nav{display:flex;gap:24px;font-size:.84rem;font-weight:500}
+.menu nav a{opacity:.85}.menu nav a:hover{opacity:1}
+.menu .dir{display:flex;align-items:center;gap:6px;flex:none}
+.menu .pill{padding:8px 16px}
+.idiomas{display:flex;border:1px solid currentColor;border-radius:999px;padding:2px;opacity:.9}
+.idiomas button{font-size:.68rem;font-weight:700;padding:5px 9px;border-radius:999px;letter-spacing:.06em;display:flex;align-items:center;gap:5px}
+.idiomas button.on{background:currentColor}
+.idiomas button.on span{color:var(--cal)}
+.menu:not(.solido) .idiomas button.on span{color:#1c1c1c}
+.bandeira{width:15px;height:15px;border-radius:50%;flex:none;background-size:cover;background-position:center;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.f-pt{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='12' height='20' fill='%23046A38'/%3E%3Crect x='12' width='18' height='20' fill='%23DA291C'/%3E%3Ccircle cx='12' cy='10' r='4.4' fill='%23FFE900'/%3E%3Ccircle cx='12' cy='10' r='2.8' fill='%23DA291C'/%3E%3Crect x='10.7' y='8.4' width='2.6' height='3.4' rx='.9' fill='%23fff'/%3E%3C/svg%3E");background-position:38% center}
+.f-es{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='20' fill='%23AA151B'/%3E%3Crect y='5' width='30' height='10' fill='%23F1BF00'/%3E%3C/svg%3E")}
+.f-en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30'%3E%3Crect width='60' height='30' fill='%23012169'/%3E%3Cpath d='M0 0 60 30M60 0 0 30' stroke='%23fff' stroke-width='6'/%3E%3Cpath d='M0 0 60 30M60 0 0 30' stroke='%23C8102E' stroke-width='2'/%3E%3Cpath d='M30 0v30M0 15h60' stroke='%23fff' stroke-width='10'/%3E%3Cpath d='M30 0v30M0 15h60' stroke='%23C8102E' stroke-width='6'/%3E%3C/svg%3E")}
+@media(max-width:560px){.idiomas button span{display:none}.idiomas button{padding:5px}}
+
+/* capa: foto inteira, texto em baixo a esquerda, titulo sobe linha a linha */
+.capa{position:relative;min-height:100dvh;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);color:#fff;overflow:hidden;border-radius:0 0 var(--raio) var(--raio);background:var(--ria)}
+.capa .foto{position:relative;overflow:hidden;order:2;min-height:100%}
+.capa .foto img{position:absolute;inset:0}
+.capa .foto img{width:100%;height:100%;object-fit:cover;object-position:center 62%;transform:scale(1.08);transition:transform 2.2s var(--ease)}
+.capa.pronta .foto img{transform:scale(1)}
+.capa .foto::after{content:"";position:absolute;inset:0 0 auto 0;height:120px;background:linear-gradient(180deg,rgba(10,20,28,.35),rgba(10,20,28,0))}
+.capa .conteudo{position:relative;z-index:1;align-self:end;padding:120px clamp(24px,5vw,72px) clamp(56px,9vh,96px)}
+.capa .chip{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.92}
+.capa h1{font-size:clamp(2.6rem,4.4vw,4.3rem);line-height:1.04;letter-spacing:-.025em;margin:14px 0 0}
+.capa h1 .l{display:block;padding-bottom:.04em}
+.capa h1 .l>span{display:block;white-space:nowrap;transform:translateY(16px);transition:transform 1.1s var(--ease)}
+.capa h1 .l:nth-child(2)>span{transition-delay:.12s}
+.capa h1 em{font-style:italic;color:#F2BFA6}
+.capa.pronta h1 .l>span{transform:none}
+.capa .sub{max-width:36ch;margin-top:18px;font-size:clamp(1rem,1.4vw,1.15rem);font-weight:500;line-height:1.5;color:var(--sobre-ria)}
+.capa .acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.capa .acoes .pill{padding:12px 24px;font-size:.88rem}
+.capa .pill.contorno{color:#fff;border-color:rgba(255,255,255,.6)}
+
+/* blocos */
+section{position:relative}
+.bloco{padding:clamp(80px,11vw,140px) 0}
+.cab{display:grid;gap:14px;max-width:760px}
+h2{font-size:clamp(2.1rem,4.6vw,3.6rem);line-height:1.04;letter-spacing:-.02em}
+.cab p{color:var(--tinta-2);font-size:1.04rem;max-width:58ch}
+
+/* as casas */
+.casas{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(14px,2vw,24px);margin-top:clamp(36px,5vw,56px)}
+.cartao{position:relative;border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column;color:var(--tinta);background:#fff;box-shadow:0 30px 60px -44px rgba(22,34,44,.45)}
+.cartao .ft{position:relative;overflow:hidden;aspect-ratio:4/3}
+.cartao .ft img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.cartao:hover .ft img{transform:scale(1.04)}
+
+.cartao .txt{position:relative;z-index:1;padding:clamp(22px,3vw,36px);display:grid;gap:10px;justify-items:start}
+.cartao h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.05}
+.cartao p{font-size:.98rem;max-width:44ch;color:var(--tinta-2)}
+.cartao .pill{margin-top:6px}
+.cartao.vazio{justify-content:center;background:var(--cal-2);box-shadow:none;min-height:220px}
+.cartao.vazio p{color:var(--tinta-2)}
+
+/* casa */
+.texto-topo{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,80px);align-items:end;margin-top:clamp(28px,4vw,44px)}
+.lead{font-size:clamp(1.35rem,2.3vw,1.9rem);line-height:1.32;letter-spacing:-.01em;color:var(--tinta)}
+.corpo{color:var(--tinta-2);font-size:1.02rem;max-width:56ch}
+
+/* piso a piso: corte da casa, tocavel */
+.pisos{display:grid;grid-template-columns:minmax(220px,.8fr) 1.2fr;gap:clamp(22px,4vw,64px);align-items:center;margin-top:clamp(48px,7vw,88px);padding:clamp(22px,3vw,40px);border-radius:var(--raio);background:#fff;box-shadow:0 30px 60px -44px rgba(22,34,44,.45)}
+.corte{display:grid;gap:8px;position:relative}
+.corte::before{content:"";position:absolute;left:-6px;right:-6px;bottom:-10px;height:3px;border-radius:2px;background:var(--tinta);opacity:.85}
+.piso{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 18px;border-radius:14px;border:1px solid var(--linha);background:var(--cal);text-align:left;transition:background .35s,color .35s,border-color .35s,transform .45s var(--ease)}
+.piso:nth-child(1){margin:0 14%;border-radius:14px 14px 6px 6px}
+.piso:hover{transform:translateX(4px)}
+.piso .piso-nome{font-size:1.2rem}
+.piso .ir svg{width:16px;height:16px;opacity:.55;display:block}.piso.on .ir svg{opacity:1}
+.piso.on{background:var(--ria);color:var(--sobre-ria);border-color:var(--ria)}
+.piso:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+.painel{min-height:220px}
+.painel .rotulo{display:block;margin-bottom:10px}
+.painel h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:clamp(1.6rem,2.6vw,2.2rem);line-height:1.1}
+.painel ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.painel li{display:flex;gap:10px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:var(--cal);font-size:.95rem;line-height:1.4}
+.painel li svg{width:17px;height:17px;flex:none;margin-top:1px;color:var(--terra)}
+.painel .troca{animation:entra .6s var(--ease)}
+@keyframes entra{from{transform:translateY(12px)}to{transform:none}}
+
+.info3{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(20px,3vw,44px);margin-top:clamp(48px,7vw,80px)}
+.info3 h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:1.35rem;margin-bottom:8px}
+.info3 p{color:var(--tinta-2);font-size:.96rem}
+.info3>div{border-top:2px solid var(--tinta);padding-top:18px}
+.info3>div:first-child{grid-column:span 1}
+.cta-casa{margin-top:clamp(32px,5vw,48px)}
+
+/* fita de fotos: as fotos dela sao em pe, ficam inteiras */
+.galeria{padding:clamp(72px,10vw,120px) 0 clamp(80px,11vw,140px);background:var(--cal-2);border-radius:var(--raio);margin:0 10px}
+.galeria .topo{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.setas{display:flex;gap:8px}
+.setas button{width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;background:#fff;transition:transform .3s var(--ease),background .3s}
+.setas button:hover{transform:translateY(-2px)}
+.setas svg{width:18px;height:18px}
+.fita{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(240px,28vw,380px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(20px,calc((100vw - 1200px)/2));padding:clamp(32px,4vw,48px) max(20px,calc((100vw - 1200px)/2)) 12px;scrollbar-width:none;overscroll-behavior-x:contain}
+.fita::-webkit-scrollbar{display:none}
+.fita button{scroll-snap-align:start;border-radius:18px;overflow:hidden;aspect-ratio:3/4;background:var(--cal);box-shadow:0 24px 40px -30px rgba(22,34,44,.5)}
+.fita img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.fita button:hover img{transform:scale(1.05)}
+.conta-fita{margin-top:14px;font-size:.82rem;color:var(--tinta-2)}
+
+/* olhao */
+.escuro{margin:clamp(60px,8vw,100px) 10px 0;border-radius:var(--raio);background:var(--ria);color:var(--sobre-ria)}
+.escuro .cab p{color:var(--sobre-ria-2)}
+.regiao-grade{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:start;margin-top:clamp(36px,5vw,56px)}
+.lugares{list-style:none;border-top:1px solid rgba(255,255,255,.16)}
+.lugar{border-bottom:1px solid rgba(255,255,255,.16)}
+.lugar button{width:100%;display:grid;grid-template-columns:1fr 22px;gap:14px;align-items:center;text-align:left;padding:20px 0}
+.lugar .nome{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.25rem,2vw,1.6rem)}
+.lugar .mais{width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.4);display:grid;place-items:center;transition:transform .3s}
+.lugar .mais svg{width:11px;height:11px}
+.lugar.aberto .mais{transform:rotate(45deg)}
+.lugar .txt{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
+.lugar.aberto .txt{grid-template-rows:1fr}
+.lugar .txt>div{overflow:hidden}
+.lugar .txt p{padding:0 0 22px;color:var(--sobre-ria-2);max-width:52ch}
+.mapa{position:sticky;top:96px;border-radius:18px;overflow:hidden;aspect-ratio:4/4.4;background:var(--ria-2)}
+.mapa iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.3) contrast(1.05)}
+.mapa a{position:absolute;left:12px;bottom:12px}
+
+/* reserva */
+.reserva-grade{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.passos{list-style:none;display:grid;gap:18px;margin-top:30px}
+.passos li{display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start;font-size:.96rem;color:var(--tinta-2)}
+.passos b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ria);color:#fff;font-weight:700;font-size:.85rem}
+.consulta{background:#fff;border-radius:var(--raio);padding:clamp(22px,3vw,34px);box-shadow:0 30px 60px -38px rgba(22,34,44,.45)}
+.consulta h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:1.7rem;margin-bottom:18px}
+.seletor{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.seletor label{position:relative;cursor:pointer}
+.seletor input{position:absolute;opacity:0;pointer-events:none}
+.seletor span{display:block;text-align:center;padding:11px 12px;border:1px solid var(--linha);border-radius:14px;font-weight:600;font-size:.92rem;transition:background .2s,color .2s,border-color .2s}
+.seletor input:checked+span{background:var(--ria);color:#fff;border-color:var(--ria)}
+.seletor input:focus-visible+span{outline:2px solid var(--terra);outline-offset:2px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.campo{display:grid;gap:6px;border:1px solid var(--linha);border-radius:14px;padding:10px 14px;transition:border-color .2s}
+.campo:focus-within{border-color:var(--terra)}
+.campo label{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2)}
+.campo input,.campo textarea{border:0;outline:0;font:inherit;font-size:.98rem;color:var(--tinta);background:transparent;width:100%}
+.campo textarea{resize:none;min-height:54px}
+.largo{grid-column:1/-1}
+.contador{display:flex;align-items:center;justify-content:space-between}
+.contador div{display:flex;align-items:center;gap:12px}
+.contador button{width:30px;height:30px;border-radius:50%;border:1px solid var(--linha);font-size:1rem;line-height:1}
+.contador output{min-width:18px;text-align:center;font-weight:700}
+.envios{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.envios .pill{justify-content:center;padding:12px 16px;font-size:.86rem}
+.consulta .aviso{margin-top:12px;font-size:.8rem;color:var(--tinta-2);text-align:center}
+.consulta .erro{color:#9B2C2C;font-size:.85rem;margin-top:10px;text-align:center}
+
+/* contacto e fim */
+.contatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:clamp(36px,5vw,56px)}
+.contato-item{background:#fff;border-radius:18px;padding:22px 24px;display:grid;gap:6px;align-content:start;transition:transform .3s var(--ease),box-shadow .3s;min-width:0}
+.contato-item:hover{transform:translateY(-2px);box-shadow:0 24px 40px -30px rgba(22,34,44,.45)}
+.contato-item small{font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-2)}
+.contato-item span{font-size:1rem;font-weight:600;overflow-wrap:anywhere}
+.fim{margin:0 10px 10px;border-radius:var(--raio);overflow:hidden;position:relative;color:#fff;background:var(--ria);text-align:center}
+.fim .ft{position:absolute;inset:0}
+.fim .ft img{width:100%;height:100%;object-fit:cover;object-position:center 55%;opacity:.42}
+.fim .wrap{position:relative;padding:clamp(90px,13vw,160px) 0}
+.fim h2{max-width:15ch;margin:0 auto 26px}
+footer{padding:26px 0 40px;font-size:.78rem;color:var(--tinta-2)}
+footer .wrap{display:flex;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+
+/* visor */
+.visor{position:fixed;inset:0;z-index:40;background:rgba(10,16,22,.95);display:none;align-items:center;justify-content:center}
+.visor.on{display:flex}
+.visor img{max-width:min(1400px,92vw);max-height:84vh;border-radius:14px;object-fit:contain}
+.visor button{position:absolute;color:#fff;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);display:grid;place-items:center;background:rgba(10,16,22,.4)}
+.visor button svg{width:18px;height:18px}
+.visor .fechar{top:18px;right:18px}.visor .ant{left:18px}.visor .prox{right:18px}
+.visor .conta{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.75);font-size:.8rem;letter-spacing:.1em}
+
+/* v4: paisagens de Olhao; titulos sem palavra sozinha; menos vazio */
+.paisagens{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px;margin-top:clamp(32px,5vw,52px)}
+.paisagens figure{margin:0}
+.paisagens .ft{border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:var(--ria-2)}
+.paisagens img{width:100%;height:100%;object-fit:cover}
+.paisagens figcaption{margin-top:10px;font-size:.9rem;font-weight:600;color:var(--sobre-ria)}
+h1,h2,h3,.lead,.piso-nome,.lugar .nome{text-wrap:balance}
+p,li{text-wrap:pretty}
+.bloco{padding:clamp(64px,9vw,112px) 0}
+.casas{align-items:stretch}
+.hide{display:none!important}
+
+/* ---------- motion ---------- */
+/* bloco: so sobe (texto nunca transparente) */
+.rv{transform:translateY(26px);transition:transform 1s var(--ease)}
+.rv.in{transform:none}
+/* foto: abre como uma janela ao entrar */
+.revela{clip-path:inset(14% 10% 0 10% round var(--raio));transition:clip-path 1.25s var(--ease)}
+.revela img{transform:scale(1.14);transition:transform 1.6s var(--ease)}
+.revela.in{clip-path:inset(0 0 0 0 round 0)}
+.revela.in img{transform:none}
+.fita button.revela{clip-path:inset(10% 0 0 0 round 18px)}
+.fita button.revela.in{clip-path:inset(0 0 0 0 round 18px)}
+/* capa: a foto recua ao rolar (navegadores com scroll-driven animations; os outros ficam parados) */
+@supports (animation-timeline: scroll()){
+  @media (prefers-reduced-motion:no-preference){
+    .capa.pronta .foto img{animation:recua linear both;animation-timeline:scroll(root);animation-range:0 100vh}
+    @keyframes recua{from{transform:none}to{transform:translateY(10%) scale(1.08)}}
+  }
+}
+
+@media (max-width:960px){
+  .menu nav{display:none}
+  .texto-topo,.pisos,.regiao-grade,.reserva-grade{grid-template-columns:1fr}
+  .casas{grid-template-columns:1fr}
+  .mapa{position:relative;top:0;aspect-ratio:16/11}
+  .info3{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .menu{padding-left:16px}
+  .menu .reservar{display:none}
+  .capa{grid-template-columns:1fr;grid-template-rows:minmax(320px,52svh) auto;min-height:0}
+  .paisagens{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:76vw;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:-20px;padding-right:20px}
+  .paisagens::-webkit-scrollbar{display:none}
+  .paisagens figure{scroll-snap-align:start}
+  .capa .foto{order:0}
+  .capa .conteudo{padding:28px 20px 40px;align-self:start}
+  .capa h1{font-size:clamp(2.4rem,11vw,3.4rem);margin-top:10px}
+  .capa .sub{margin-top:12px}
+  .capa .acoes{margin-top:20px}
+  .escuro,.fim,.galeria{margin-left:6px;margin-right:6px}
+  .painel ul{grid-template-columns:1fr}
+  .piso{padding:15px 16px}
+  .fita{grid-auto-columns:76vw}
+  .setas{display:none}
+  .campos,.envios{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv,.revela,.revela img,.capa .foto img,.capa h1 .l>span{transition:none!important;transform:none!important;clip-path:none!important}
+  .painel .troca{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header class="menu" id="menu">
+  <a class="marca" href="#topo">Casas de Olhão</a>
+  <nav><a href="#casas" data-i="m_casas"></a><a href="#galeria" data-i="m_fotos"></a><a href="#olhao" data-i="m_regiao"></a><a href="#contacto" data-i="m_contato"></a></nav>
+  <div class="dir">
+    <div class="idiomas"><button type="button" data-l="pt" aria-label="Português"><i class="bandeira f-pt"></i><span>PT</span></button><button type="button" data-l="en" aria-label="English"><i class="bandeira f-en"></i><span>EN</span></button><button type="button" data-l="es" aria-label="Español"><i class="bandeira f-es"></i><span>ES</span></button></div>
+    <a class="pill cheio reservar" href="#reserva" data-i="cta"></a>
+  </div>
+</header>
+
+<section class="capa" id="topo">
+  <div class="foto"><img src="fotos/jeronimo-terraco-cobertura.jpg" alt="" fetchpriority="high"></div>
+  <div class="conteudo">
+    <span class="chip" data-i="chip"></span>
+    <h1 id="titulo"></h1>
+    <p class="sub" data-i="sub"></p>
+    <div class="acoes">
+      <a class="pill cheio" href="#reserva"><span data-i="cta"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="pill contorno" href="#casas" data-i="ver_casas"></a>
+    </div>
+  </div>
+</section>
+
+<section class="bloco" id="casas"><div class="wrap">
+  <div class="cab rv"><h2 data-i="h_casas"></h2><p data-i="s_casas"></p></div>
+  <div class="casas" id="cartoes"></div>
+</div></section>
+
+<div id="secoes-casas"></div>
+
+<section class="bloco escuro" id="olhao"><div class="wrap">
+  <div class="cab rv"><h2 data-i="h_regiao"></h2><p data-i="s_regiao"></p></div>
+  <div class="paisagens rv">
+    <figure><div class="ft revela"><img src="fotos/regiao-ria-formosa.jpg" alt="Ria Formosa" loading="lazy"></div><figcaption data-i="leg_ria"></figcaption></figure>
+    <figure><div class="ft revela"><img src="fotos/regiao-culatra.jpg" alt="Ilha da Culatra" loading="lazy"></div><figcaption data-i="leg_culatra"></figcaption></figure>
+    <figure><div class="ft revela"><img src="fotos/regiao-moinho-mare.jpg" alt="Moinho de maré em Olhão" loading="lazy"></div><figcaption data-i="leg_moinho"></figcaption></figure>
+  </div>
+  <div class="regiao-grade">
+    <div class="rv"><ul class="lugares" id="lugares"></ul></div>
+    <div class="mapa rv">
+      <iframe src="https://maps.google.com/maps?q=Olh%C3%A3o%2C%20Portugal&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Olhão"></iframe>
+      <a class="pill claro" href="https://www.google.com/maps/search/?api=1&amp;query=Olh%C3%A3o%2C%20Portugal" target="_blank" rel="noopener" data-i="ver_mapa"></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="bloco" id="reserva"><div class="wrap reserva-grade">
+  <div class="rv">
+    <div class="cab"><span class="rotulo" data-i="t_res"></span><h2 data-i="h_res"></h2><p data-i="s_res"></p></div>
+    <ol class="passos">
+      <li><b>1</b><span data-i="p1"></span></li>
+      <li><b>2</b><span data-i="p2"></span></li>
+      <li><b>3</b><span data-i="p3"></span></li>
+    </ol>
+  </div>
+  <form class="consulta rv" id="consulta" novalidate>
+    <h3 data-i="f_titulo"></h3>
+    <div class="seletor" id="seletor" role="radiogroup"></div>
+    <div class="campos">
+      <div class="campo"><label for="chegada" data-i="f_chegada"></label><input type="date" id="chegada"></div>
+      <div class="campo"><label for="saida" data-i="f_saida"></label><input type="date" id="saida"></div>
+      <div class="campo largo contador"><label data-i="f_hospedes"></label><div><button type="button" id="menos" aria-label="-">&minus;</button><output id="qtd">2</output><button type="button" id="mais" aria-label="+">+</button></div></div>
+      <div class="campo largo"><label for="nome" data-i="f_nome"></label><input type="text" id="nome" autocomplete="name"></div>
+      <div class="campo largo"><label for="obs" data-i="f_obs"></label><textarea id="obs" rows="2"></textarea></div>
+    </div>
+    <p class="erro hide" id="erro" role="alert"></p>
+    <div class="envios">
+      <button class="pill cheio" type="button" id="porEmail"><span data-i="f_email"></span></button>
+      <button class="pill contorno" type="button" id="porWhats"><span data-i="f_whats"></span></button>
+    </div>
+    <p class="aviso" data-i="f_aviso"></p>
+  </form>
+</div></section>
+
+<section class="bloco" id="contacto" style="padding-top:0"><div class="wrap">
+  <div class="cab rv"><h2 data-i="h_contato"></h2></div>
+  <div class="contatos rv">
+    <a class="contato-item" id="ctWhats" href="#"><small>WhatsApp</small><span>+351 925 541 680</span></a>
+    <a class="contato-item" id="ctMail" href="#"><small>Email</small><span id="ctMailTxt"></span></a>
+    <a class="contato-item" href="https://www.google.com/maps/search/?api=1&amp;query=Olh%C3%A3o%2C%20Portugal" target="_blank" rel="noopener"><small data-i="t_end"></small><span>Olhão, Algarve, Portugal</span></a>
+  </div>
+</div></section>
+
+<section class="fim">
+  <div class="ft"><img src="fotos/regiao-olhao-da-ria.jpg" alt="" loading="lazy"></div>
+  <div class="wrap rv">
+    <h2 data-i="fim"></h2>
+    <a class="pill cheio" href="#reserva" data-i="cta"></a>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <span>&copy; 2026 Praças e Traços, Lda. <span id="rnal"></span></span>
+  <span data-i="rodape"></span>
+</div></footer>
+
+<div class="visor" id="visor" role="dialog" aria-modal="true">
+  <button type="button" class="fechar" aria-label="fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button type="button" class="ant" aria-label="anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <img alt="">
+  <button type="button" class="prox" aria-label="seguinte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+  <span class="conta"></span>
+</div>
+
+<script>
+/* ===== CONFIGURACAO ===== */
+var CONFIG = {
+  WHATS: '351925541680',                 // WhatsApp da Isabel (925 541 680)
+  EMAIL: 'casarao.al.2020@gmail.com',    // um email para as duas casas; o assunto diz a casa
+  RNAL: {}                               // ex.: { jeronimo: '12345/AL', casarao: '67890/AL' } (a confirmar com a Isabel)
+};
+
+/* As casas. Casarao AL: quando chegarem fotos e texto, preencher igual a Casa Jeronimo. "pisos" e opcional. */
+var CASAS = [
+  { id:'jeronimo', nome:'Casa Jerónimo', cartao:'fotos/jeronimo-sala.jpg',
+    fotos:['jeronimo-sala.jpg','jeronimo-cozinha.jpg','jeronimo-terraco-cobertura.jpg','jeronimo-recanto-leitura.jpg','jeronimo-canto-refeicoes.jpg','jeronimo-casa-de-banho.jpg'],
+    texto:{
+      pt:{ resumo:'Casa de pescadores renovada na zona histórica de Olhão. Quarto em suite e terraço na cobertura.',
+        lead:'Encantadora casa de pescadores na zona histórica de Olhão, a poucos minutos a pé da frente ribeirinha, dos mercados tradicionais e do cais de embarque para as ilhas da Ria Formosa.',
+        corpo:'Bem-vindo a esta charmosa casa de pescadores totalmente renovada, que conserva todo o encanto das suas origens. Situada a uma curta distância a pé da frente marítima, permite desfrutar facilmente do passeio arborizado, dos famosos mercados de Olhão, de restaurantes e bares, bem como dos barcos para as ilhas da Ria Formosa. Aqui, tudo foi pensado para proporcionar umas férias inesquecíveis, com harmonia, calma e bem-estar.',
+        pisos:[['Cobertura','Terraço soalheiro na cobertura',['Sofás e espreguiçadeiras','Sol do Algarve durante todo o dia']],
+               ['1.º andar','Sala, cozinha e terraço',['Sala acolhedora com sofá-cama','Cozinha totalmente equipada','Terraço ideal para refeições ao ar livre','Segunda casa de banho']],
+               ['Rés do chão','Quarto em suite',['Quarto com cama de casal','Casa de banho completa com duche italiano']]],
+        blocos:[['Acesso dos hóspedes','O acesso é feito por uma rua calma e de fácil localização. À chegada, os hóspedes são recebidos por um membro da nossa equipa, que fará uma visita guiada à casa.'],
+          ['Estacionamento','Poderão existir lugares de estacionamento disponíveis na rua exterior à propriedade; caso contrário, encontrará estacionamento gratuito nas proximidades.']] },
+      en:{ resumo:'A renovated fisherman’s house in Olhão’s historic quarter. En-suite bedroom and roof terrace.',
+        lead:'A charming fisherman’s house in the historic quarter of Olhão, a few minutes’ walk from the waterfront, the traditional markets and the ferry pier for the islands of the Ria Formosa.',
+        corpo:'Welcome to this charming, fully renovated fisherman’s house, which keeps all the charm of its origins. A short walk from the seafront, it puts the tree-lined promenade, Olhão’s famous markets, restaurants and bars, and the boats to the Ria Formosa islands within easy reach. Everything here has been designed for an unforgettable holiday, with harmony, calm and well-being.',
+        pisos:[['Roof','Sunny roof terrace',['Sofas and sun loungers','Algarve sun all day long']],
+               ['First floor','Living room, kitchen and terrace',['Cosy living room with sofa bed','Fully equipped kitchen','Terrace ideal for eating outdoors','Second bathroom']],
+               ['Ground floor','En-suite bedroom',['Bedroom with a double bed','Full bathroom with walk-in shower']]],
+        blocos:[['Guest access','Access is via a quiet street that is easy to find. On arrival, guests are welcomed by a member of our team, who gives a guided tour of the house.'],
+          ['Parking','There may be parking spaces on the street outside the property; otherwise, you will find free parking nearby.']] },
+      es:{ resumo:'Casa de pescadores renovada en el casco histórico de Olhão. Dormitorio en suite y terraza en la azotea.',
+        lead:'Encantadora casa de pescadores en el casco histórico de Olhão, a pocos minutos a pie del paseo junto a la ría, de los mercados tradicionales y del muelle de embarque a las islas de la Ria Formosa.',
+        corpo:'Bienvenido a esta encantadora casa de pescadores totalmente renovada, que conserva todo el encanto de sus orígenes. A poca distancia a pie del paseo marítimo, permite disfrutar fácilmente del paseo arbolado, de los famosos mercados de Olhão, de restaurantes y bares, y de los barcos a las islas de la Ria Formosa. Aquí todo está pensado para unas vacaciones inolvidables, con armonía, calma y bienestar.',
+        pisos:[['Azotea','Terraza soleada en la azotea',['Sofás y tumbonas','Sol del Algarve todo el día']],
+               ['Primera planta','Salón, cocina y terraza',['Salón acogedor con sofá cama','Cocina totalmente equipada','Terraza ideal para comer al aire libre','Segundo baño']],
+               ['Planta baja','Dormitorio en suite',['Dormitorio con cama de matrimonio','Baño completo con ducha a ras de suelo']]],
+        blocos:[['Acceso de los huéspedes','Se accede por una calle tranquila y fácil de encontrar. A la llegada, un miembro de nuestro equipo recibe a los huéspedes y les enseña la casa.'],
+          ['Aparcamiento','Puede haber plazas de aparcamiento en la calle junto a la propiedad; si no, encontrará aparcamiento gratuito en las inmediaciones.']] }
+    } },
+  { id:'casarao', nome:'Casarão AL', cartao:'', fotos:[], texto:null }
+];
+
+var REGIAO = [
+  {nome:'Parque Natural da Ria Formosa',pt:'Laguna de canais, sapais e ilhas-barreira, cheia de aves.',en:'A lagoon of channels, salt marshes and barrier islands, full of birdlife.',es:'Laguna de canales, marismas e islas barrera, llena de aves.'},
+  {nome:'Mercados de Olhão',pt:'Os dois edifícios de tijolo vermelho na frente-ria, com peixe e fruta da região.',en:'The two red-brick buildings on the waterfront, with local fish and produce.',es:'Los dos edificios de ladrillo rojo frente a la ría, con pescado y fruta de la zona.'},
+  {nome:'Ilhas da Armona e da Culatra',pt:'Praias de areia fina a uma curta viagem de barco a partir de Olhão.',en:'Fine sand beaches a short ferry ride from Olhão.',es:'Playas de arena fina a un corto trayecto en barco desde Olhão.'},
+  {nome:'Faro',pt:'A cidade velha dentro das muralhas e o aeroporto, a poucos minutos de carro.',en:'The walled old town and the airport, a few minutes away by car.',es:'El casco antiguo amurallado y el aeropuerto, a pocos minutos en coche.'}
+];
+
+var FIXO = {
+  pt:{m_casas:'As casas',m_fotos:'Fotografias',m_regiao:'Olhão',m_contato:'Contactos',cta:'Pedir reserva',ver_casas:'Ver as casas',
+      chip:'Olhão, Algarve',h1:['Casa Jerónimo','e <em>Casarão</em> AL'],sub:'Duas casas para férias em Olhão. Reserve diretamente com a equipa que recebe os hóspedes.',
+      h_casas:'As casas',s_casas:'O pedido de reserva é feito aqui no site e segue diretamente para a nossa equipa.',
+      ver_casa:'Ver a casa',pedir:'Pedir reserva desta casa',breve:'Fotografias em breve',info:'Pedir informações',
+      dica:'Toque num piso para ver o que tem.',fotos:'Fotografias da {n}',passe:'Deslize para ver todas as fotografias.',
+      h_regiao:'Perto de casa',s_regiao:'O que visitar em Olhão e nos arredores.',ver_mapa:'Abrir no mapa',
+      t_res:'Reservar',h_res:'Consulte a disponibilidade',s_res:'Sem intermediários: o pedido chega diretamente à equipa que recebe os hóspedes.',
+      p1:'Escolha a casa, as datas e o número de hóspedes.',p2:'Envie o pedido por email ou por WhatsApp.',p3:'Respondemos com a disponibilidade e o preço.',
+      f_titulo:'Pedido de reserva',f_chegada:'Chegada',f_saida:'Saída',f_hospedes:'Hóspedes',f_nome:'Nome',f_obs:'Observações',
+      f_email:'Enviar por email',f_whats:'Enviar por WhatsApp',f_aviso:'Enviar o pedido não tem custo nem compromisso.',f_datas:'Indique a data de chegada e a de saída.',
+      h_contato:'Contactos',t_end:'Localização',
+      fim:'Já tem datas?',rodape:'Site feito pela 27LAB. Fotografias da região: Wikimedia Commons e Flickr (licenças CC BY e CC BY-SA).',leg_ria:'Ria Formosa',leg_culatra:'Ilha da Culatra',leg_moinho:'Moinho de maré, Olhão',rnal:'Registo AL n.º',
+      msg:{ola:'Olá, gostaria de pedir uma reserva.',casa:'Casa',c:'Chegada',s:'Saída',h:'Hóspedes',n:'Nome',o:'Observações'}},
+  en:{m_casas:'The houses',m_fotos:'Photos',m_regiao:'Olhão',m_contato:'Contact',cta:'Request a booking',ver_casas:'See the houses',
+      chip:'Olhão, Algarve',h1:['Casa Jerónimo','and <em>Casarão</em> AL'],sub:'Two holiday homes in Olhão. Book directly with the team that welcomes our guests.',
+      h_casas:'The houses',s_casas:'Booking requests are made here on the website and go straight to our team.',
+      ver_casa:'See the house',pedir:'Request this house',breve:'Photos coming soon',info:'Ask for information',
+      dica:'Tap a floor to see what is on it.',fotos:'Photos of {n}',passe:'Swipe to see all the photos.',
+      h_regiao:'Nearby',s_regiao:'What to visit in and around Olhão.',ver_mapa:'Open in maps',
+      t_res:'Book',h_res:'Check availability',s_res:'No middleman: your request goes straight to the team that welcomes our guests.',
+      p1:'Choose the house, the dates and the number of guests.',p2:'Send the request by email or WhatsApp.',p3:'We reply with availability and price.',
+      f_titulo:'Booking request',f_chegada:'Check-in',f_saida:'Check-out',f_hospedes:'Guests',f_nome:'Name',f_obs:'Notes',
+      f_email:'Send by email',f_whats:'Send by WhatsApp',f_aviso:'Sending a request is free and without obligation.',f_datas:'Please enter your check-in and check-out dates.',
+      h_contato:'Contact',t_end:'Location',
+      fim:'Got your dates?',rodape:'Website by 27LAB. Area photos: Wikimedia Commons and Flickr (CC BY and CC BY-SA licences).',leg_ria:'Ria Formosa',leg_culatra:'Culatra Island',leg_moinho:'Tide mill, Olhão',rnal:'AL licence no.',
+      msg:{ola:'Hello, I would like to request a booking.',casa:'House',c:'Check-in',s:'Check-out',h:'Guests',n:'Name',o:'Notes'}},
+  es:{m_casas:'Las casas',m_fotos:'Fotos',m_regiao:'Olhão',m_contato:'Contacto',cta:'Pedir reserva',ver_casas:'Ver las casas',
+      chip:'Olhão, Algarve',h1:['Casa Jerónimo','y <em>Casarão</em> AL'],sub:'Dos casas de vacaciones en Olhão. Reserve directamente con el equipo que recibe a los huéspedes.',
+      h_casas:'Las casas',s_casas:'La solicitud de reserva se hace aquí, en la web, y llega directamente a nuestro equipo.',
+      ver_casa:'Ver la casa',pedir:'Pedir esta casa',breve:'Fotos muy pronto',info:'Pedir información',
+      dica:'Toque una planta para ver lo que tiene.',fotos:'Fotos de {n}',passe:'Deslice para ver todas las fotos.',
+      h_regiao:'Cerca de casa',s_regiao:'Qué visitar en Olhão y alrededores.',ver_mapa:'Abrir en el mapa',
+      t_res:'Reservar',h_res:'Consulte la disponibilidad',s_res:'Sin intermediarios: su solicitud llega directamente al equipo que recibe a los huéspedes.',
+      p1:'Elija la casa, las fechas y el número de huéspedes.',p2:'Envíe la solicitud por email o por WhatsApp.',p3:'Le respondemos con la disponibilidad y el precio.',
+      f_titulo:'Solicitud de reserva',f_chegada:'Llegada',f_saida:'Salida',f_hospedes:'Huéspedes',f_nome:'Nombre',f_obs:'Observaciones',
+      f_email:'Enviar por email',f_whats:'Enviar por WhatsApp',f_aviso:'Enviar la solicitud no tiene coste ni compromiso.',f_datas:'Indique la fecha de llegada y la de salida.',
+      h_contato:'Contacto',t_end:'Ubicación',
+      fim:'¿Ya tiene fechas?',rodape:'Web hecha por 27LAB. Fotos de la zona: Wikimedia Commons y Flickr (licencias CC BY y CC BY-SA).',leg_ria:'Ria Formosa',leg_culatra:'Isla de la Culatra',leg_moinho:'Molino de marea, Olhão',rnal:'Registro AL n.º',
+      msg:{ola:'Hola, me gustaría solicitar una reserva.',casa:'Casa',c:'Llegada',s:'Salida',h:'Huéspedes',n:'Nombre',o:'Observaciones'}}
+};
+var LANG = 'pt';
+var SETA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+var OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12l5 5L20 6"/></svg>';
+var MAIS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg>';
+var ESQ = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>';
+var DIR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>';
+function el(tag, cls, txt){ var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+function temConteudo(c){ return c.fotos.length && c.texto; }
+function botao(cls, texto, href){ var a = el('a', 'pill ' + cls); a.href = href; a.innerHTML = '<span></span>' + SETA; a.firstChild.textContent = texto; return a; }
+
+/* ---------- titulo da capa: linhas que sobem ---------- */
+function montarTitulo(){
+  var h = document.getElementById('titulo'); h.innerHTML = '';
+  FIXO[LANG].h1.forEach(function(l){ var s = el('span', 'l'), i = el('span'); i.innerHTML = l; s.appendChild(i); h.appendChild(s); });
+}
+
+/* ---------- cartoes ---------- */
+function montarCartoes(){
+  var box = document.getElementById('cartoes'), f = FIXO[LANG]; box.innerHTML = '';
+  CASAS.forEach(function(c){
+    var cheio = temConteudo(c), a = el('div', 'cartao ' + (cheio ? 'cheio rv' : 'vazio rv'));
+    if (cheio && c.cartao) { var ft = el('div', 'ft revela'), im = el('img'); im.src = c.cartao; im.alt = c.nome; im.loading = 'lazy'; ft.appendChild(im); a.appendChild(ft); }
+    var t = el('div', 'txt');
+    if (!cheio) t.appendChild(el('span', 'rotulo', f.breve));
+    t.appendChild(el('h3', null, c.nome));
+    if (cheio) t.appendChild(el('p', null, c.texto[LANG].resumo));
+    var b = botao(cheio ? 'cheio' : 'contorno', cheio ? f.ver_casa : f.info, cheio ? '#' + c.id : '#reserva');
+    if (!cheio) b.addEventListener('click', function(){ escolherCasa(c.id); });
+    t.appendChild(b); a.appendChild(t); box.appendChild(a);
+  });
+}
+
+/* ---------- secao de cada casa ---------- */
+var GAL = {}, galAtual = null, atual = 0;
+function montarSecoes(){
+  var box = document.getElementById('secoes-casas'), f = FIXO[LANG]; box.innerHTML = '';
+  CASAS.filter(temConteudo).forEach(function(c, ci){
+    var tx = c.texto[LANG], s = el('section', 'bloco casa-sec'); s.id = c.id;
+    var w = el('div', 'wrap');
+    var cab = el('div', 'cab rv'); cab.appendChild(el('h2', null, c.nome)); w.appendChild(cab);
+    var topo = el('div', 'texto-topo rv'); topo.appendChild(el('p', 'lead', tx.lead)); topo.appendChild(el('p', 'corpo', tx.corpo)); w.appendChild(topo);
+    if (tx.pisos) w.appendChild(montarPisos(tx.pisos, f));
+    var info = el('div', 'info3 rv');
+    tx.blocos.forEach(function(bl){ var d = el('div'); d.appendChild(el('h3', null, bl[0])); d.appendChild(el('p', null, bl[1])); info.appendChild(d); });
+    w.appendChild(info);
+    var p = botao('cheio cta-casa rv', f.pedir, '#reserva'); p.addEventListener('click', function(){ escolherCasa(c.id); }); w.appendChild(p);
+    s.appendChild(w); box.appendChild(s);
+    box.appendChild(montarGaleria(c, f, ci === 0 ? 'galeria' : 'galeria-' + c.id));
+  });
+}
+function montarPisos(pisos, f){
+  var box = el('div', 'pisos rv'), corte = el('div', 'corte'), painel = el('div', 'painel');
+  corte.setAttribute('role', 'tablist');
+  function mostrar(i){
+    corte.querySelectorAll('.piso').forEach(function(b, j){ b.classList.toggle('on', i === j); b.setAttribute('aria-selected', i === j); });
+    painel.innerHTML = ''; var d = el('div', 'troca'), pi = pisos[i];
+    d.appendChild(el('span', 'rotulo', pi[0])); d.appendChild(el('h3', null, pi[1]));
+    var ul = el('ul'); pi[2].forEach(function(t){ var li = el('li'); li.innerHTML = OK; li.appendChild(el('span', null, t)); ul.appendChild(li); });
+    d.appendChild(ul); painel.appendChild(d);
+  }
+  pisos.forEach(function(pi, i){
+    var b = el('button', 'piso'); b.type = 'button'; b.setAttribute('role', 'tab');
+    b.appendChild(el('span', 'piso-nome', pi[0])); var sv = el('span'); sv.innerHTML = DIR; sv.className = 'ir'; b.appendChild(sv);
+    b.addEventListener('click', function(){ mostrar(i); }); b.addEventListener('mouseenter', function(){ if (matchMedia('(hover:hover)').matches) mostrar(i); });
+    corte.appendChild(b);
+  });
+  var lado = el('div'); lado.appendChild(corte); var dica = el('p', 'conta-fita', f.dica); dica.style.marginTop = '22px'; lado.appendChild(dica);
+  box.appendChild(lado); box.appendChild(painel); mostrar(0);
+  return box;
+}
+function montarGaleria(c, f, id){
+  var s = el('section', 'galeria'); s.id = id; GAL[c.id] = c.fotos;
+  var w = el('div', 'wrap topo rv'); w.appendChild(el('h2', null, f.fotos.replace('{n}', c.nome)));
+  var setas = el('div', 'setas'), a = el('button'), b = el('button'); a.type = b.type = 'button'; a.innerHTML = ESQ; b.innerHTML = DIR;
+  a.setAttribute('aria-label', 'anterior'); b.setAttribute('aria-label', 'seguinte'); setas.appendChild(a); setas.appendChild(b); w.appendChild(setas); s.appendChild(w);
+  var fita = el('div', 'fita');
+  c.fotos.forEach(function(n, i){
+    var bt = el('button', 'revela'); bt.type = 'button'; bt.setAttribute('aria-label', c.nome + ', foto ' + (i + 1));
+    var im = el('img'); im.src = 'fotos/' + n; im.alt = c.nome; im.loading = 'lazy'; bt.appendChild(im);
+    bt.style.transitionDelay = Math.min(i, 3) * 0.08 + 's';
+    bt.addEventListener('click', function(){ abrir(c.id, i); }); fita.appendChild(bt);
+  });
+  s.appendChild(fita);
+  var passo = function(d){ fita.scrollBy({left: d * fita.querySelector('button').offsetWidth * 1.05, behavior: 'smooth'}); };
+  a.addEventListener('click', function(){ passo(-1); }); b.addEventListener('click', function(){ passo(1); });
+  var nota = el('p', 'conta-fita wrap', f.passe); s.appendChild(nota);
+  return s;
+}
+
+/* ---------- visor ---------- */
+var visor = document.getElementById('visor');
+function abrir(id, i){ galAtual = id; var fs = GAL[id]; atual = (i + fs.length) % fs.length; visor.querySelector('img').src = 'fotos/' + fs[atual]; visor.querySelector('.conta').textContent = (atual + 1) + ' / ' + fs.length; visor.classList.add('on'); }
+function fechar(){ visor.classList.remove('on'); }
+visor.querySelector('.fechar').addEventListener('click', fechar);
+visor.querySelector('.ant').addEventListener('click', function(){ abrir(galAtual, atual - 1); });
+visor.querySelector('.prox').addEventListener('click', function(){ abrir(galAtual, atual + 1); });
+visor.addEventListener('click', function(e){ if (e.target === visor) fechar(); });
+addEventListener('keydown', function(e){ if (!visor.classList.contains('on')) return; if (e.key === 'Escape') fechar(); if (e.key === 'ArrowLeft') abrir(galAtual, atual - 1); if (e.key === 'ArrowRight') abrir(galAtual, atual + 1); });
+
+/* ---------- regiao ---------- */
+function montarRegiao(){
+  var box = document.getElementById('lugares'); box.innerHTML = '';
+  REGIAO.forEach(function(d, i){
+    var li = el('li', 'lugar' + (i === 0 ? ' aberto' : '')), b = el('button'); b.type = 'button';
+    b.appendChild(el('span', 'nome', d.nome));
+    var mais = el('span', 'mais'); mais.innerHTML = MAIS; b.appendChild(mais);
+    var t = el('div', 'txt'), dv = el('div'); dv.appendChild(el('p', null, d[LANG] || d.pt)); t.appendChild(dv);
+    b.addEventListener('click', function(){ li.classList.toggle('aberto'); });
+    li.appendChild(b); li.appendChild(t); box.appendChild(li);
+  });
+}
+
+/* ---------- pedido de reserva ---------- */
+var casaEscolhida = 'jeronimo';
+function montarSeletor(){
+  var box = document.getElementById('seletor'); box.innerHTML = '';
+  CASAS.forEach(function(c){
+    var l = el('label'), i = el('input'); i.type = 'radio'; i.name = 'casa'; i.value = c.id; i.checked = c.id === casaEscolhida;
+    i.addEventListener('change', function(){ casaEscolhida = c.id; });
+    l.appendChild(i); l.appendChild(el('span', null, c.nome)); box.appendChild(l);
+  });
+}
+function escolherCasa(id){ casaEscolhida = id; montarSeletor(); }
+(function(){
+  var qtd = document.getElementById('qtd'), n = 2;
+  document.getElementById('menos').addEventListener('click', function(){ n = Math.max(1, n - 1); qtd.textContent = n; });
+  document.getElementById('mais').addEventListener('click', function(){ n = Math.min(12, n + 1); qtd.textContent = n; });
+  var hoje = new Date().toISOString().slice(0, 10), ch = document.getElementById('chegada'), sa = document.getElementById('saida'), erro = document.getElementById('erro');
+  ch.min = hoje; sa.min = hoje;
+  ch.addEventListener('change', function(){ sa.min = ch.value || hoje; if (sa.value && sa.value <= ch.value) sa.value = ''; });
+  function dataLocal(v){ var p = v.split('-'); return p[2] + '/' + p[1] + '/' + p[0]; }
+  function pedido(){
+    if (!ch.value || !sa.value) { erro.textContent = FIXO[LANG].f_datas; erro.classList.remove('hide'); return null; }
+    erro.classList.add('hide');
+    var m = FIXO[LANG].msg, casa = CASAS.filter(function(c){ return c.id === casaEscolhida; })[0].nome;
+    var nome = document.getElementById('nome').value.trim(), obs = document.getElementById('obs').value.trim();
+    var linhas = [m.ola, '', m.casa + ': ' + casa, m.c + ': ' + dataLocal(ch.value), m.s + ': ' + dataLocal(sa.value), m.h + ': ' + n];
+    if (nome) linhas.push(m.n + ': ' + nome);
+    if (obs) linhas.push(m.o + ': ' + obs);
+    // Assunto sempre em portugues e com o nome da casa: a Isabel filtra pelos dois.
+    var assunto = 'Pedido de reserva | ' + casa + ' | ' + dataLocal(ch.value) + ' a ' + dataLocal(sa.value) + (LANG !== 'pt' ? ' | ' + LANG.toUpperCase() : '');
+    return { assunto: assunto, corpo: linhas.join('\n') };
+  }
+  window.montarPedido = pedido;
+  document.getElementById('porEmail').addEventListener('click', function(){
+    var p = pedido(); if (!p) return;
+    location.href = 'mailto:' + CONFIG.EMAIL + '?subject=' + encodeURIComponent(p.assunto) + '&body=' + encodeURIComponent(p.corpo);
+  });
+  document.getElementById('porWhats').addEventListener('click', function(){
+    var p = pedido(); if (!p) return;
+    window.open('https://wa.me/' + CONFIG.WHATS + '?text=' + encodeURIComponent(p.corpo), '_blank', 'noopener');
+  });
+})();
+
+/* ---------- contactos ---------- */
+document.getElementById('ctWhats').href = 'https://wa.me/' + CONFIG.WHATS;
+document.getElementById('ctMail').href = 'mailto:' + CONFIG.EMAIL;
+document.getElementById('ctMailTxt').textContent = CONFIG.EMAIL;
+
+/* ---------- entrada: blocos sobem, fotos abrem (IntersectionObserver, sem ouvir o scroll) ---------- */
+var reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches, io = null;
+if ('IntersectionObserver' in window && !reduzido) io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+function entrar(){ document.querySelectorAll('.rv:not(.in),.revela:not(.in)').forEach(function(e){ if (io) io.observe(e); else e.classList.add('in'); }); }
+
+/* ---------- idioma ---------- */
+function aplicar(l){
+  LANG = l; var f = FIXO[l];
+  document.querySelectorAll('[data-i]').forEach(function(e){ var v = f[e.getAttribute('data-i')]; if (typeof v === 'string') e.textContent = v; });
+  document.querySelectorAll('.idiomas button').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-l') === l); });
+  document.documentElement.lang = l === 'pt' ? 'pt-PT' : l;
+  var r = []; CASAS.forEach(function(c){ if (CONFIG.RNAL[c.id]) r.push(c.nome + ': ' + f.rnal + ' ' + CONFIG.RNAL[c.id]); });
+  document.getElementById('rnal').textContent = r.join(' | ');
+  montarTitulo(); montarCartoes(); montarSecoes(); montarRegiao(); montarSeletor(); entrar();
+}
+document.querySelectorAll('.idiomas button').forEach(function(b){ b.addEventListener('click', function(){ aplicar(b.getAttribute('data-l')); }); });
+
+/* ---------- menu solido fora da capa (observador, sem ouvir o scroll) ---------- */
+var menu = document.getElementById('menu'), capa = document.getElementById('topo');
+if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ menu.classList.toggle('solido', !es[0].isIntersecting); }, {rootMargin:'-80px 0px 0px 0px'}).observe(capa);
+
+var nav = (navigator.language || 'pt').slice(0, 2);
+aplicar(FIXO[nav] ? nav : 'pt');
+var img0 = capa.querySelector('img');
+// O titulo nunca pode ficar escondido: solta no load da foto ou, no maximo, em 1,2 s.
+function pronta(){ capa.classList.add('pronta'); }
+if (img0.complete) setTimeout(pronta, 60); else { img0.addEventListener('load', pronta); }
+setTimeout(pronta, 1200);
+</script>
+</body>
+</html>
